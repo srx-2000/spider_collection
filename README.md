@@ -1,4 +1,4 @@
-### Git-爬虫
+### 爬虫-spider
 
 ​	这个库主要用来装一些平时用来学习或者搞着玩的爬虫，主要涉及技术点：requests，parsel，BeautifulSoup，线程使用，代理池使用及封装，pandas简单应用，matplotlib简单应用，scrapy框架简单应用。库中所包含的爬虫如果需要使用代理池技术的皆以使用 [jhao104/proxy_pool](https://github.com/jhao104/proxy_pool)代理池，后经过我个人再次封装并将其部署到相应的服务器，以基本保障了我个人的ip使用，具体使用方法详见：[代理池封装](https://github.com/srx-2000/spider_collection/tree/master/proxy_pool)。感谢大家的star与fork，本项目中的任一爬虫皆是在本机或服务器上部署运行成功后上传的，如在运行时出现任何问题欢迎大家在issue中提出。
 
